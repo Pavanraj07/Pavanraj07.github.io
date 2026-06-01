@@ -1,0 +1,812 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Pavan Raj | Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#0f172a;
+color:#ffffff;
+overflow-x:hidden;
+}
+
+::-webkit-scrollbar{
+width:8px;
+}
+
+::-webkit-scrollbar-thumb{
+background:#38bdf8;
+border-radius:10px;
+}
+
+section{
+padding:90px 10%;
+}
+
+a{
+text-decoration:none;
+}
+
+/* NAVBAR */
+
+nav{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+padding:15px 8%;
+background:rgba(51,65,85,0.85);
+backdrop-filter:blur(10px);
+display:flex;
+justify-content:space-between;
+align-items:center;
+z-index:1000;
+}
+
+.logo{
+font-size:28px;
+font-weight:700;
+color:#38bdf8;
+}
+
+nav ul{
+display:flex;
+gap:30px;
+list-style:none;
+}
+
+
+nav ul li a{
+color:#38bdf8;
+font-weight:600;
+transition:.3s;
+}
+
+nav ul li a:hover{
+color:#38bdf8;
+}
+
+/* HERO SECTION */
+
+.hero{
+min-height:100vh;
+display:flex;
+align-items:center;
+justify-content:space-between;
+gap:60px;
+padding-top:120px;
+}
+
+.hero-content{
+flex:1;
+}
+
+.hero-content h3{
+font-size:28px;
+color:#38bdf8;
+}
+
+.hero-content h1{
+font-size:65px;
+font-weight:800;
+margin:10px 0;
+}
+
+.hero-content h2{
+font-size:30px;
+font-weight:500;
+color:#cbd5e1;
+margin-bottom:20px;
+}
+
+.hero-content p{
+font-size:18px;
+line-height:1.8;
+color:#cbd5e1;
+max-width:650px;
+}
+
+.hero-btns{
+margin-top:30px;
+display:flex;
+gap:20px;
+flex-wrap:wrap;
+}
+
+.btn{
+padding:14px 30px;
+background:#38bdf8;
+color:#0f172a;
+font-weight:600;
+border-radius:30px;
+transition:.3s;
+}
+
+.btn:hover{
+transform:translateY(-4px);
+background:#38bdf8;
+color:#0f172a;
+}
+
+.btn-outline{
+padding:14px 30px;
+border:2px solid #38bdf8;
+color:#38bdf8;
+border-radius:30px;
+transition:.3s;
+}
+
+.btn-outline:hover{
+background:#38bdf8;
+color:#0f172a;
+}
+
+.hero-image{
+flex:1;
+display:flex;
+justify-content:center;
+}
+
+.hero-image img{
+width:350px;
+height:350px;
+border-radius:50%;
+object-fit:cover;
+object-position:center 30%;
+border:5px solid #38bdf8;
+box-shadow:0 0 30px rgba(56,189,248,.4);
+}
+
+/* SECTION TITLE */
+
+.section-title{
+text-align:center;
+font-size:42px;
+margin-bottom:50px;
+color:#38bdf8;
+}
+
+/* ABOUT */
+
+.about-card{
+background:#1e293b;
+padding:35px;
+border-radius:20px;
+line-height:1.9;
+font-size:17px;
+color:#cbd5e1;
+}
+
+/* EDUCATION */
+
+.edu-card{
+background:#1e293b;
+padding:30px;
+border-radius:20px;
+text-align:center;
+}
+
+.edu-card h3{
+font-size:28px;
+margin-bottom:10px;
+color:#38bdf8;
+}
+
+.edu-card p{
+margin:8px 0;
+color:#cbd5e1;
+}
+
+/* SKILLS */
+
+.skills-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+gap:20px;
+}
+
+.skill{
+background:#1e293b;
+padding:20px;
+text-align:center;
+border-radius:15px;
+font-weight:600;
+transition:.3s;
+}
+
+.skill:hover{
+transform:translateY(-8px);
+background:#38bdf8;
+color:#0f172a;
+}
+
+/* PROJECTS */
+
+.projects-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+gap:25px;
+}
+
+.project-card{
+background:#1e293b;
+padding:25px;
+border-radius:20px;
+transition:.3s;
+}
+
+.project-card:hover{
+transform:translateY(-10px);
+}
+
+.project-card h3{
+color:#38bdf8;
+margin-bottom:15px;
+}
+
+.project-card p{
+color:#cbd5e1;
+margin-bottom:20px;
+}
+
+.project-card a{
+display:inline-block;
+padding:10px 18px;
+background:#38bdf8;
+color:#0f172a;
+border-radius:10px;
+font-weight:600;
+}
+/* INTERNSHIP */
+
+.timeline{
+display:grid;
+gap:25px;
+}
+
+.timeline-card{
+background:#1e293b;
+padding:30px;
+border-radius:20px;
+}
+
+.timeline-card h3{
+color:#38bdf8;
+margin-bottom:10px;
+}
+
+.timeline-card h4{
+color:#ffffff;
+margin-bottom:10px;
+}
+
+.timeline-card p{
+color:#cbd5e1;
+line-height:1.8;
+}
+
+/* CERTIFICATIONS */
+
+.cert-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.cert-card{
+background:#1e293b;
+padding:25px;
+border-radius:20px;
+text-align:center;
+transition:.3s;
+}
+
+
+.cert-card:hover{
+transform:translateY(-8px);
+background:#38bdf8;
+color:#0f172a;
+}
+
+.cert-card:hover h3{
+color:#0f172a;
+}
+
+.cert-card h3{
+color:#38bdf8;
+}
+
+/* PUBLICATION */
+
+.pub-card{
+background:#1e293b;
+padding:30px;
+border-radius:20px;
+text-align:center;
+}
+
+.pub-card h3{
+color:#38bdf8;
+margin-bottom:10px;
+}
+
+/* CONTACT */
+
+.contact-container{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:50px;
+}
+
+.contact-left{
+display:flex;
+flex-direction:column;
+gap:25px;
+}
+
+.contact-item{
+background:#1e293b;
+padding:20px;
+border-radius:15px;
+}
+
+.contact-item h3{
+color:#38bdf8;
+margin-bottom:8px;
+}
+
+.contact-item a{
+color:#cbd5e1;
+word-break:break-word;
+}
+
+.social-icons{
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+margin-top:20px;
+}
+
+.social-icons a{
+width:60px;
+height:60px;
+display:flex;
+align-items:center;
+justify-content:center;
+background:#1e293b;
+border-radius:50%;
+font-size:24px;
+color:#38bdf8;
+transition:0.3s;
+}
+
+.social-icons a:hover{
+background:#38bdf8;
+color:#0f172a;
+transform:translateY(-8px);
+box-shadow:0 0 20px #38bdf8;
+}
+
+footer{
+background:#020617;
+padding:25px;
+text-align:center;
+margin-top:50px;
+color:#cbd5e1;
+}
+
+@media(max-width:900px){
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:50px;
+    padding:120px 8% 80px;
+    flex-wrap:wrap;
+}
+
+.hero-content{
+    flex:1;
+    min-width:300px;
+}
+
+.contact-container{
+grid-template-columns:1fr;
+}
+.hero-image{
+    width: 550px;
+    height: 550px;
+    border-radius: 50%;
+    overflow: hidden;
+}
+
+.hero-image img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 15%;
+}
+
+.hero-image img:hover{
+transform:scale(1.05);
+}
+
+.hero-content h1{
+font-size:48px;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav>
+<div class="logo">Pavan Raj</div>
+
+<ul>
+<li><a href="#about">About</a></li>
+<li><a href="#education">Education</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#internship">Internship</a></li>
+<li><a href="#certifications">Certifications</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h3>Hello, I'm</h3>
+
+<h1>Pavan Raj</h1>
+
+<h2>Computer Science & Design Engineering Student</h2>
+
+<p>
+Computer Science and Design Engineering student with a strong
+foundation in software development, UI/UX design, and web technologies.
+Skilled in Python, Java, HTML, CSS, and Android application development.
+Published researcher with a keen interest in creating innovative and
+impactful digital solutions.
+</p>
+
+<div class="hero-btns">
+
+<a href="#projects" class="btn">View Projects</a>
+
+<a href="Pavan_Raj_Resume.pdf" class="btn-outline" download>
+Download Resume
+</a>
+
+</div>
+
+</div>
+
+<div class="hero-image">
+
+<img src="pavanraj.png" alt="Pavan Raj">
+
+</div>
+
+</section>
+
+<section id="about">
+
+<h2 class="section-title">About Me</h2>
+
+<div class="about-card">
+
+Computer Science and Design Engineering student with a strong
+foundation in software development, UI/UX design, and web technologies.
+Skilled in Python, Java, HTML, CSS, and Android application development.
+Experienced in academic projects focused on solving real-world problems
+through user-centered design. Published researcher with a keen interest
+in creating innovative and impactful digital solutions.
+
+</div>
+
+</section>
+
+<section id="education">
+
+<h2 class="section-title">Education</h2>
+
+<div class="edu-card">
+
+<h3>Alva's Institute of Engineering and Technology</h3>
+
+<p><strong>Degree:</strong> Bachelor of Engineering</p>
+
+<p><strong>CGPA:</strong> 8.37</p>
+
+<p><strong>Graduation Year:</strong> 2026</p>
+
+</div>
+
+</section>
+
+<section id="skills">
+
+<h2 class="section-title">Skills</h2>
+
+<div class="skills-grid">
+
+<div class="skill">Python</div>
+<div class="skill">Java</div>
+<div class="skill">HTML</div>
+<div class="skill">CSS</div>
+<div class="skill">Figma</div>
+<div class="skill">UI/UX Design</div>
+<div class="skill">Android Studio</div>
+<div class="skill">Git & GitHub</div>
+
+</div>
+
+</section>
+
+<section id="projects">
+
+<h2 class="section-title">Projects</h2>
+
+<div class="projects-grid">
+
+<div class="project-card">
+
+<h3>Inventory Management System</h3>
+
+<p>
+Prepared a mini project on Inventory Management System using databases
+to improve stock control, organization, and tracking across industries.
+</p>
+
+<a href="https://invtrack.onrender.com/" target="_blank">
+View Project
+</a>
+
+</div>
+
+<div class="project-card">
+
+<h3>Predictive Self-Healing in Kubernetes</h3>
+
+<p>
+Auto-detects anomalies and performs corrective actions to ensure
+system resilience without manual intervention.
+</p>
+
+<a href="https://github.com/anveshshettyy/selfheal-kubernetes" target="_blank">
+GitHub
+</a>
+
+</div>
+
+<div class="project-card">
+
+<h3>Madhu Siri - Bee Farmer Harmony App</h3>
+
+<p>
+Developed a mobile application to facilitate communication between
+farmers and beekeepers.
+</p>
+
+<a href="https://github.com/Pavanraj07/MadhuSiri" target="_blank">
+GitHub
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="internship">
+
+<h2 class="section-title">Internship Experience</h2>
+
+<div class="timeline">
+
+<div class="timeline-card">
+
+<h3>MindMatrix.io</h3>
+
+<h4>Android App Development Intern – GenAI</h4>
+
+<p>
+Duration: 5 Months
+</p>
+
+<p>
+As an Android App Development Intern at MindMatrix.io,
+I am involved in learning and developing Android applications
+using Kotlin and Android Studio while exploring the integration
+of Generative AI technologies.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="certifications">
+
+<h2 class="section-title">Certifications</h2>
+
+<div class="cert-grid">
+
+<div class="cert-card">
+<h3>UiPath Developer</h3>
+</div>
+
+<div class="cert-card">
+<h3>Cloud Computing</h3>
+</div>
+
+<div class="cert-card">
+<h3>Responsive Web Design</h3>
+</div>
+
+<div class="cert-card">
+<h3>Internet of Things (IoT)</h3>
+</div>
+
+<div class="cert-card">
+<h3>Cybersecurity</h3>
+</div>
+
+<div class="cert-card">
+<h3>Codechef</h3>
+</div>
+
+<div class="cert-card">
+<h3>Deloitte</h3>
+</div>
+
+<div class="cert-card">
+<h3>ServiceNow</h3>
+</div>
+
+</div>
+
+</section>
+
+<section id="publication">
+
+<h2 class="section-title">Research Publication</h2>
+
+<div class="pub-card">
+
+<h3>Human-Centered Design in Engineering</h3>
+
+<p>
+Published in 2024
+</p>
+
+<p>
+International Journal of Advanced Research in Science,
+Communication and Technology (IJARSCT)
+</p>
+
+<br>
+
+<a class="btn"
+href="https://www.ijarsct.co.in/Paper19228.pdf"
+target="_blank">
+View Journal
+</a>
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<h2 class="section-title">Contact Me</h2>
+
+<div class="contact-container">
+
+<div class="contact-left">
+
+<div class="contact-item">
+<h3>Email</h3>
+<a href="mailto:pavanrajcsd152@gmail.com">
+pavanrajcsd152@gmail.com
+</a>
+</div>
+
+<div class="contact-item">
+<h3>Phone</h3>
+<a href="tel:+919035142481">
++91 9035142481
+</a>
+</div>
+
+<div class="contact-item">
+<h3>Location</h3>
+<p>Mangalore, India</p>
+</div>
+
+</div>
+
+<div class="contact-right">
+
+<h3 style="color:#38bdf8;">
+Connect With Me
+</h3>
+
+<div class="social-icons">
+
+<a href="https://www.linkedin.com/in/pavan-raj-a083072a1/"
+target="_blank">
+<i class="fab fa-linkedin-in"></i>
+</a>
+
+<a href="https://github.com/Pavanraj07"
+target="_blank">
+<i class="fab fa-github"></i>
+</a>
+
+<a href="https://leetcode.com/u/Pavanraj07/"
+target="_blank">
+<i class="fas fa-code"></i>
+</a>
+
+<a href="https://www.codechef.com/users/al_4al22cg039"
+target="_blank">
+<i class="fas fa-laptop-code"></i>
+</a>
+
+<a href="https://www.instagram.com/pavanraj_suvarna_07/"
+target="_blank">
+<i class="fab fa-instagram"></i>
+</a>
+
+<a href="mailto:pavanrajcsd152@gmail.com">
+<i class="fas fa-envelope"></i>
+</a>
+
+</div>
+
+<br><br>
+
+
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>
+© 2026 Pavan Raj. All Rights Reserved.
+</p>
+
+</footer>
+
+</body>
+</html>
